@@ -53,42 +53,49 @@ loremly uses the same engine as [loremly.com](https://www.loremly.com). The same
 - **CLI.** Run `npx loremly` to get text or image files without writing code.
 - **Runs anywhere.** No dependencies. Works in Node 20+, browsers, Deno, Bun and edge runtimes. Ships ESM, CommonJS and TypeScript types.
 
-## Installation
+## Quick start
+
+**1. Install**
 
 ```bash
 npm install loremly
 ```
 
-Only install `sharp` if you need PNG, JPG or WebP files in Node:
+**2. Get text**
+
+```js
+import { paragraphs, words } from "loremly";
+
+paragraphs(3);   // 3 paragraphs of Lorem Ipsum
+words(5);        // "Lorem ipsum dolor sit amet."
+```
+
+That's it. Ask for `paragraphs`, `sentences`, `words` or `characters`, and pass how many you want.
+
+**3. Get an image**
+
+```js
+import { placeholder } from "loremly";
+
+placeholder({ size: "600x400" });   // an SVG: a grey box labelled "600 × 400"
+```
+
+**No code?** Run it in your terminal without installing anything:
 
 ```bash
-npm install sharp
+npx loremly 5 words
 ```
 
-## Quick start
-
-```js
-import { paragraphs, sentences, words, characters } from "loremly";
-
-paragraphs(3);                                   // 3 paragraphs of Latin text
-words(5, { seed: "demo" });                      // => "Lorem ipsum dolor sit amet."
-sentences(1, { flavor: "tech", seed: "demo" });  // => "Ship the MVP, deploy to the edge, iterate fast."
-characters(40, { seed: "demo" });                // => "Lorem ipsum dolor sit amet, consectetur."
-```
-
-```js
-import { placeholder, photoUrl } from "loremly";
-
-placeholder({ size: "600x400" });  // SVG string: a grey box with the label "600 × 400"
-photoUrl({ size: "800x600", category: "food", seed: "menu" });
-// => "https://www.loremly.com/api/v1/photo?w=800&h=600&seed=menu&category=food"
-```
-
-CommonJS works too:
+<details>
+<summary>Using <code>require</code> (CommonJS)?</summary>
 
 ```js
 const { paragraphs } = require("loremly");
 ```
+
+</details>
+
+Next: [same text every time](#get-the-same-text-every-time), [HTML or Markdown output](#choose-an-output-format), [real photos](#use-a-real-photo), or [every option](#api).
 
 ## Usage
 
@@ -243,7 +250,7 @@ const photo = await fetchPhoto({ size: "800x600", category: "food", seed: "menu"
 await writeFile("dish.jpg", photo.data);
 ```
 
-Each function returns `{ data, type, ext, width, height }`, where `data` is a `Buffer`. PNG, JPG and WebP need `sharp`. SVG does not. `fetchPhoto` downloads from loremly.com, so it needs internet access.
+Each function returns `{ data, type, ext, width, height }`, where `data` is a `Buffer`. PNG, JPG and WebP need `sharp` (`npm install sharp`). SVG does not. `fetchPhoto` downloads from loremly.com, so it needs internet access.
 
 ### Use the CLI
 
