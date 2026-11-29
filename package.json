@@ -62,7 +62,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "loremly": "./dist/cli.js"
+    "loremly": "dist/cli.js"
   },
   "files": [
     "dist"
