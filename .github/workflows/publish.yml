@@ -2,8 +2,7 @@ name: Publish to npm
 
 # Runs when a version tag is pushed, e.g. `git tag v1.0.0 && git push origin v1.0.0`.
 # Uses npm Trusted Publishing (OIDC): no npm token is stored in GitHub.
-# The version is staged, not published: a maintainer approves it with 2FA on npmjs.com
-# (or `npm stage list loremly` then `npm stage approve <stage-id>`) before it goes live.
+# The version goes live on npm straight away, with provenance.
 on:
   push:
     tags: ["v*"]
@@ -23,7 +22,7 @@ jobs:
           node-version: 24
           # No registry-url: it writes a placeholder token that npm would try instead of OIDC.
 
-      # Trusted Publishing and `npm stage` need a recent npm.
+      # Trusted Publishing needs npm 11.5.1 or later.
       - run: npm install -g npm@latest && npm --version
 
       - run: npm ci
@@ -37,11 +36,10 @@ jobs:
           fi
 
       # prepublishOnly runs the type check, build and tests first.
-      # Staged: goes live only after a maintainer approves it with 2FA.
-      - name: npm stage publish
+      - name: npm publish
         run: |
           set -o pipefail
-          npm stage publish --loglevel verbose 2>&1 | tee publish.log
+          npm publish --loglevel verbose 2>&1 | tee publish.log
       - name: Show npm login (OIDC) details
         if: failure()
         run: grep -iE "oidc|E40[0-9]|ENEEDAUTH" publish.log | sed 's/^/::warning::/' || true
