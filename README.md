@@ -86,14 +86,11 @@ placeholder({ size: "600x400" });   // an SVG: a grey box labelled "600 × 400"
 npx loremly 5 words
 ```
 
-<details>
-<summary>Using <code>require</code> (CommonJS)?</summary>
+**Using `require` (CommonJS)?** That works too:
 
 ```js
 const { paragraphs } = require("loremly");
 ```
-
-</details>
 
 Next: [same text every time](#get-the-same-text-every-time), [HTML or Markdown output](#choose-an-output-format), [real photos](#use-a-real-photo), or [every option](#api).
 
