@@ -1,6 +1,7 @@
 // Runs against the built package (npm run build first). Uses only node:test.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { test } from "node:test";
 import lorem, {
@@ -14,7 +15,7 @@ import lorem, {
   TEXT_PRESETS,
 } from "../dist/index.js";
 
-const cli = new URL("../dist/cli.js", import.meta.url).pathname;
+const cli = fileURLToPath(new URL("../dist/cli.js", import.meta.url));
 
 test("default export returns 4 paragraphs starting with Lorem ipsum", () => {
   const out = lorem();

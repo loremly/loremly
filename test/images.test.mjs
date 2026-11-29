@@ -1,6 +1,7 @@
 // Runs against the built package (npm run build first). Uses only node:test.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -19,7 +20,7 @@ import {
 } from "../dist/index.js";
 import { fetchPhoto, renderIllustration, renderPlaceholder } from "../dist/node.js";
 
-const cli = new URL("../dist/cli.js", import.meta.url).pathname;
+const cli = fileURLToPath(new URL("../dist/cli.js", import.meta.url));
 const tmp = mkdtempSync(join(tmpdir(), "loremly-test-"));
 after(() => rmSync(tmp, { recursive: true, force: true }));
 

@@ -1,10 +1,48 @@
-# loremly
+<p align="center">
+  <a href="https://www.loremly.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loremly/loremly/main/docs/logo-dark.svg">
+      <img src="https://raw.githubusercontent.com/loremly/loremly/main/docs/logo.svg" alt="Loremly" width="260">
+    </picture>
+  </a>
+</p>
 
-Lorem ipsum text and placeholder images for JavaScript, TypeScript and the command line.
+<p align="center">
+  <a href="https://www.npmjs.com/package/loremly"><img src="https://img.shields.io/npm/v/loremly.svg" alt="npm version"></a>
+  <a href="https://bundlephobia.com/package/loremly"><img src="https://img.shields.io/bundlephobia/minzip/loremly" alt="bundle size"></a>
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="zero dependencies">
+  <a href="https://github.com/loremly/loremly/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/loremly.svg" alt="MIT license"></a>
+</p>
 
-[![npm version](https://img.shields.io/npm/v/loremly.svg)](https://www.npmjs.com/package/loremly) [![bundle size](https://img.shields.io/bundlephobia/minzip/loremly)](https://bundlephobia.com/package/loremly) [![license](https://img.shields.io/npm/l/loremly.svg)](LICENSE)
+<p align="center"><b>Lorem ipsum text and placeholder images for JavaScript, TypeScript and the command line.</b></p>
+
+<p align="center">
+  <a href="https://www.loremly.com"><b>Try it online</b></a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#use-the-cli">CLI</a> ·
+  <a href="#api">API reference</a> ·
+  <a href="https://www.loremly.com/docs">REST API</a>
+</p>
 
 loremly uses the same engine as [loremly.com](https://www.loremly.com). The same options and seed give the same text in this package, on the website and from the REST API.
+
+## Use it three ways
+
+| Where | How |
+|---|---|
+| **Browser** | [loremly.com](https://www.loremly.com): pick paragraphs, words or characters, then copy as text, HTML, Markdown, JSON or JSX |
+| **Code** | `npm install loremly`, then `paragraphs(3)` |
+| **Terminal** | `npx loremly 50 words` |
+
+<p align="center">
+  <a href="https://www.loremly.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loremly/loremly/main/docs/home-dark.png">
+      <img src="https://raw.githubusercontent.com/loremly/loremly/main/docs/home.png" alt="The Loremly website: a Lorem Ipsum generator with quick-start presets, a choice of paragraphs, sentences, words, lists or characters, and output tabs for Text, HTML, Markdown, JSON and JSX" width="100%">
+    </picture>
+  </a>
+</p>
+<p align="center"><sub>The same engine runs <a href="https://www.loremly.com">loremly.com</a>.</sub></p>
 
 ## Features
 

@@ -1,6 +1,6 @@
 {
   "name": "loremly",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Lorem ipsum text and placeholder images for JavaScript and the CLI. Exact word and character counts, HTML, Markdown, JSON and JSX output, seeds, SVG placeholders and CC0 photos. Zero dependencies.",
   "keywords": [
     "lorem",
@@ -25,14 +25,13 @@
   ],
   "license": "MIT",
   "author": "CK Giri <ckgdev@gmail.com>",
-  "funding": "https://github.com/ckgiri/loremly?sponsor=1",
   "homepage": "https://www.loremly.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ckgiri/loremly.git"
+    "url": "git+https://github.com/loremly/loremly.git"
   },
   "bugs": {
-    "url": "https://github.com/ckgiri/loremly/issues"
+    "url": "https://github.com/loremly/loremly/issues"
   },
   "type": "module",
   "sideEffects": false,
