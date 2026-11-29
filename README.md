@@ -36,10 +36,7 @@ loremly uses the same engine as [loremly.com](https://www.loremly.com). The same
 
 <p align="center">
   <a href="https://www.loremly.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loremly/loremly/main/docs/home-dark.png">
-      <img src="https://raw.githubusercontent.com/loremly/loremly/main/docs/home.png" alt="The Loremly website: a Lorem Ipsum generator with quick-start presets, a choice of paragraphs, sentences, words, lists or characters, and output tabs for Text, HTML, Markdown, JSON and JSX" width="100%">
-    </picture>
+    <img src="https://raw.githubusercontent.com/loremly/loremly/main/docs/home-dark.png" alt="The Loremly website in dark mode: a Lorem Ipsum generator with quick-start presets, a choice of paragraphs, sentences, words, lists or characters, and output tabs for Text, HTML, Markdown, JSON and JSX" width="100%">
   </a>
 </p>
 <p align="center"><sub>The same engine runs <a href="https://www.loremly.com">loremly.com</a>.</sub></p>
