@@ -1,6 +1,6 @@
 {
   "name": "loremly",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Lorem ipsum text and placeholder images for JavaScript and the CLI. Exact word and character counts, HTML, Markdown, JSON and JSX output, seeds, SVG placeholders and CC0 photos. Zero dependencies.",
   "keywords": [
     "lorem",
