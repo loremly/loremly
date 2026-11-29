@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/loremly"><img src="https://img.shields.io/npm/v/loremly.svg" alt="npm version"></a>
-  <a href="https://bundlephobia.com/package/loremly"><img src="https://img.shields.io/bundlephobia/minzip/loremly" alt="bundle size"></a>
+  <img src="https://img.shields.io/badge/types-TypeScript-3178C6" alt="TypeScript types included">
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="zero dependencies">
   <a href="https://github.com/loremly/loremly/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/loremly.svg" alt="MIT license"></a>
 </p>
