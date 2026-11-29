@@ -38,4 +38,10 @@ jobs:
 
       # prepublishOnly runs the type check, build and tests first.
       # Staged: goes live only after a maintainer approves it with 2FA.
-      - run: npm stage publish
+      - name: npm stage publish
+        run: |
+          set -o pipefail
+          npm stage publish --loglevel verbose 2>&1 | tee publish.log
+      - name: Show npm login (OIDC) details
+        if: failure()
+        run: grep -iE "oidc|E40[0-9]|ENEEDAUTH" publish.log | sed 's/^/::warning::/' || true
