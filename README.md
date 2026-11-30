@@ -432,6 +432,21 @@ A count outside the range is moved to the nearest limit. For example, `paragraph
 - Node.js 20 or later, or a modern browser, Deno, Bun or an edge runtime.
 - `sharp` 0.33 or later, only for PNG, JPG and WebP files in Node.
 
+## Sponsors
+
+**Free and open source, MIT-licensed.** If this project saves you or your team time, sponsoring is the best way to give back. It funds maintenance, security fixes and new features across all my open-source packages, so they stay reliable, independent and free for everyone.
+
+<p>
+  <a href="https://github.com/sponsors/ckgiri"><img src="https://img.shields.io/badge/Sponsor-ckgiri-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor ckgiri on GitHub"></a>
+</p>
+
+| Sponsor as | You get |
+|---|---|
+| **A company** | Your logo here, with a link to your site, and early answers on issues that affect you |
+| **An individual** | Your name here, and my thanks |
+
+Thank you to everyone who supports this work. Your logo or name could be the first one here: [become a sponsor](https://github.com/sponsors/ckgiri).
+
 ## License
 
 MIT. Photos served by the loremly.com API are CC0 or public domain.
